@@ -8,7 +8,7 @@ To Spin down containers:
 `docker-compose down --remove-orphans`
 
 Restart containers:
-docker-compose down --remove-orphans; docker-compose up --build
+`docker-compose down --remove-orphans; docker-compose up --build`
 
 Running manage.py
 `docker exec -it vsav_matchdb_api_1 bash`
