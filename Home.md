@@ -38,4 +38,4 @@ Open VSCODE. On latest commit .vscode folder should be included. Go to debug tab
 
 
 ### Locally:
-Same as above but run: `Dbg Django: Local Attach` configuration.
+Same as above but run: `Dbg Django: Local Attach` configuration EXCEPT You must also specify the python interpreter to be used, ctrl+shift+p, select interpreter: `matchdb-api-somehash` -- you will know it is correct because the path starts with `/.cache/pypoetry`
