@@ -13,7 +13,7 @@ docker-compose down --remove-orphans; docker-compose up --build
 Running manage.py
 `docker exec -it vsav_matchdb_api_1 bash`
 
-<Insert steps for creating django 
+<Insert steps for creating django super user etc>
 
 Running the build outside of docker (linux):
 
@@ -26,8 +26,8 @@ Running the build outside of docker (linux):
 * `./start_server.sh` - Start server should: Restart OTHER docker containers. Read env files from `../config`. Find ip of docker network and overwrite postgres host. Run the poetry install and start django. 
 
 Debugging: 
-If you would like debugpy server to wait for the debugger to connect before starting:
-# debugpy.wait_for_client()
+If you would like debugpy server to wait for the debugger to connect before starting uncomment this line in manage.py:
+`//debugpy.wait_for_client()`
 
 Via Docker: 
 Run docker compose. 
