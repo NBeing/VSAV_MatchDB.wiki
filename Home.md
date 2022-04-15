@@ -1,4 +1,6 @@
-Welcome to the VSAV_MatchDB wiki!
+# Welcome to the VSAV_MatchDB wiki!
+
+## Docker Commands
 
 Running the Docker build: 
 Install Docker: [Read How-To Here](https://docs.docker.com/engine/install/ubuntu/)
@@ -15,7 +17,7 @@ Running manage.py
 
 <Insert steps for creating django super user etc>
 
-Running the build outside of docker (linux):
+## Running the build outside of docker (linux):
 
 * Install poetry
 
@@ -25,14 +27,15 @@ Running the build outside of docker (linux):
 * `cd <repo>/api`
 * `./start_server.sh` - Start server should: Restart OTHER docker containers. Read env files from `../config`. Find ip of docker network and overwrite postgres host. Run the poetry install and start django. 
 
-Debugging: 
+## Debugging
+
 If you would like debugpy server to wait for the debugger to connect before starting uncomment this line in manage.py:
 `//debugpy.wait_for_client()`
 
-Via Docker: 
+### Via Docker: 
 Run docker compose. 
 Open VSCODE. On latest commit .vscode folder should be included. Go to debug tab: You should find a debug configuration called `Dbg Django: Docker Attach`. Add a breakpoint in VSCODE Hit play. 
 
 
-Locally:
+### Locally:
 Same as above but run: `Dbg Django: Local Attach` configuration.
