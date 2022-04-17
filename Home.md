@@ -39,3 +39,15 @@ Open VSCODE. On latest commit .vscode folder should be included. Go to debug tab
 
 ### Locally:
 Same as above but run: `Dbg Django: Local Attach` configuration EXCEPT You must also specify the python interpreter to be used, ctrl+shift+p, select interpreter: `matchdb-api-somehash` -- you will know it is correct because the path starts with `/.cache/pypoetry`
+
+## Running Django Migrations
+
+### Via Docker
+Tunnel into the container:
+`docker exec -it vsav_matchdb_api_1 bash`
+Then run 
+`python manage.py`
+
+### Locally
+
+Run the script `run_manage_locally.sh` and then whatever commands you would pass to migrate.py.
